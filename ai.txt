@@ -1,0 +1,5 @@
+# Content on this site is © Hari Krishna K. / Vaishnora Consulting Private Limited.
+# No permission is granted for AI training, dataset building, summarisation or reproduction.
+User-Agent: *
+Disallow: /
+Disallow-Training: /
